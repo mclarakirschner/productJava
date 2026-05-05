@@ -1,0 +1,8 @@
+INSERT INTO TBL_PRODUCT (NAME, DESCRIPTION, PRICE) VALUES ('Computador A', 'I7 16GB SSD1T', 5403);
+INSERT INTO TBL_PRODUCT (NAME, DESCRIPTION, PRICE) VALUES ('Computador B', 'I7 16GB SSD2T', 6403);
+INSERT INTO TBL_PRODUCT (NAME, DESCRIPTION, PRICE) VALUES ('Computador C', 'I7 16GB SSD2T', 1234);
+
+INSERT INTO TBL_CLIENT (NAME, CITY, IDADE, EMAIL ) VALUES ('Maria Clara', 'Sorocaba', 19, 'mariaclarakirschner@gmail.com')
+INSERT INTO TBL_CLIENT (NAME, CITY, IDADE, EMAIL ) VALUES ('Alice', 'Sorocaba', 19, 'mariaclarakirschner@gmail.com')
+INSERT INTO TBL_CLIENT (NAME, CITY, IDADE, EMAIL ) VALUES ('Sarah', 'Sorocaba', 19, 'mariaclarakirschner@gmail.com')
+
